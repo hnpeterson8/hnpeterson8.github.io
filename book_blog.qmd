@@ -21,4 +21,6 @@ MAKE SURE I ANSWER THESE QUESTIONS:
     - Working towards creating model transparency, obviously within the bounds of what is necessary for protection for a company and other security factors. By also requesting personalized information about things like my credit score and encouraging others to do so as well can help show the need and want that people have to be able to be impacted by models and know why.
     - Being aware of exactly what the model is doing, how much it can predict beyond what was intended, ensuring feedback loops remain ethical and try and avoid them from having too much influence.
 - What ideas did you question, disagree with, or find incomplete, and why?
-    - 
+    - I think the author has really good points overall but the call to action I felt like was maybe to some degree a little extreme. The idea that the final decision should be a human I think is generally a good idea but sometimes isn't totally feasible but I do see her point and more human involvement should be present. I do think that she attacks corporations and other entities intentions more than she is realizing. She does make claims that do hint that some corporations don't have bad intentions but I do think, maybe niavely, that corporations and other entities do have good intentions behind the models, whether those models perform fairly or not. Overall her points I thought were pretty sound but she did have some claims that took things further than I would've thought necessary. 
+
+    - FIND SOURCES/QUOTES/SPECIFIC CHAPTERS TO REFERENCE!!
