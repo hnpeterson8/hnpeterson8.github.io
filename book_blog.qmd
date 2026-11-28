@@ -45,4 +45,4 @@ I think the author has really good points overall but the call to action I felt 
 
 
 # Conclusion
-In conclusion, Cathy O'Neil's *Weapons of Math Destruction* provides many good insights into the dangers that math and modeling can and do have on people's lives because of lack of awareness for a models scale, opacity, and damage.
+In conclusion, Cathy O'Neil's *Weapons of Math Destruction* provides many good insights into the dangers that math and modeling can and do have on people's lives because of lack of awareness for a models scale, opacity, and damage.  
