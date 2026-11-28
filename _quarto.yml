@@ -12,6 +12,8 @@ website:
         text: Tutorial Blog
       - href: data_acquisiton_blog.qmd
         text: Data Acquisition Blog
+      - href: book_blog.qmd
+        text: Book Blog
 
 format:
   html:
