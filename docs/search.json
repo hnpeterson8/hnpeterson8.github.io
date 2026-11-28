@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Home",
     "section": "",
-    "text": "Welcome to my website!\n\nRead my Tutorial Blog page\nRead my Data Acquisition Blog"
+    "text": "Welcome to my website!\n\nRead my Tutorial Blog page\nRead my Data Acquisition Blog\nRead my Book Blog"
   },
   {
     "objectID": "tutorial_blog.html#core-differences-between-r-and-python-syntax",
@@ -152,5 +152,33 @@
     "title": "Data Acquisition: How to Use College Football APIs",
     "section": "The Monopolistic Top 10",
     "text": "The Monopolistic Top 10\nExamining the extremes of the dataset highlights college football’s talent consolidation:\n\nThe Top 10: Across 7 seasons (70 possible top-10 slots), only 17 unique schools ever appeared in the top 10 recruiting rankings. Furthermore, these 17 programs represent only 4 conferences (heavily dominated by the SEC and Big Ten). Programs like Alabama, Georgia, Ohio State, and Texas effectively lock down the talent pipeline year after year.\nThe Bottom 10: Across the lowest-ranked recruiting classes, we find 57 unique teams spanning 18 conferences.\n\nThis asymmetry shows that while elite talent acquisition is a tightly guarded monopoly with immense barriers to entry, the bottom of the recruiting hierarchy is volatile and widely dispersed."
+  },
+  {
+    "objectID": "book_blog.html",
+    "href": "book_blog.html",
+    "title": "A Reflection on Weapons of Math Desctruction",
+    "section": "",
+    "text": "Weapons of Math Destruction by Cathy O’Neil describes various different models that exist in the world today that are built on predujices and other harmful bases which cause harm to many. Often times these models do not have harm as an intended consequence, but things like racial or socioeconomic biases can find their way into the model through things like proxy variables. Another one that often comes up are feedback loops. These are where the results of a poorly written model continually inform the model creating a “feedback loop”. Her main points throughout the book revolve around what she defines as the three elements of a WMD which are opacity, scale, and damage."
+  },
+  {
+    "objectID": "book_blog.html#model-transparency",
+    "href": "book_blog.html#model-transparency",
+    "title": "A Reflection on Weapons of Math Desctruction",
+    "section": "1. Model Transparency",
+    "text": "1. Model Transparency\nIn the book, Cathy O’Neil explains how often times models are not transparent and thus are hard to follow what they are actually doing. For those impacted by models, it is frustrating when you cannot get an answer as to why you were rejected from a loan, denied insurance coverage, denied a job, etc. So model transparency helps alleviate these concerns. A good example of an industry that does have regulations that do allow for people to receive these insights is the credit industry. When someone applies for a credit card or other things revolving around credit, if they are denied they are entitled to know why. Similarly, you can obtain a credit report that explains why your FICO (or other variants of that score) is what it is. This lets people know what they can do to improve their scores.\nModel transparency is also useful since it helps build trust and respect from customers, users, etc. Trust is crucial in business and can help a business succeed when people feel like they are not being lied to or deceived. Through striving to have transparent models, businesses are setting themselves up for success now and in the far future."
+  },
+  {
+    "objectID": "book_blog.html#data-and-model-awareness",
+    "href": "book_blog.html#data-and-model-awareness",
+    "title": "A Reflection on Weapons of Math Desctruction",
+    "section": "2. Data and Model Awareness",
+    "text": "2. Data and Model Awareness\nIn addition to model transparency, we also want to have greater awareness for what our model is actually doing and what data we are using. There are many proxy variables that are used in various different models for things like race, gender, socioeconomic status, etc. These aren’t all bad but often times these can lead to major problems especially when tied to race. So when we are aware of what data we are using and how it is being used, we can be more aware of what things our model is actually using to predict and strive to create more equitable models.\nData and model awareness allows us to create more fair models which again can lead to greater trust in the models and the businesses using them. Another major benefit of ensuring data and model awareness is that it can help a company stay out of legal trouble. There are many laws and regulations that help ensure fairness and equality. Violations of these laws can create major headaches and legal battles that could have been avoided by just being more aware of what your model was using."
+  },
+  {
+    "objectID": "book_blog.html#model-implications",
+    "href": "book_blog.html#model-implications",
+    "title": "A Reflection on Weapons of Math Desctruction",
+    "section": "3. Model Implications",
+    "text": "3. Model Implications\nWhen we create models, the end goal should be in mind. But often there are unintended consequences that occur from the model. These could be things like a model predicting with high inaccuracy or producing feedback loops. Inaccurate predicting is a problem usually with the fitting of the model and is something to be checked before implementing models. Inaccurate prediction can often go hand in hand with feedback loops. An example she uses of this is the LSI-R model which is used to determine if a prisoner will recidivate. These have really harmful feedback loops that keeps “riskier” people in prison longer. But because maybe they are “riskier” they are monitored more closely and therefore more likely to get caught again, feeding the feedback loop to say it was correct. When maybe they would not have done anything again if they were in prison for less time or were able to get parole.\nOnce again, by thinking through the implications of the models that one is building can help ensure trust and faith in your company remains. It can also help protect those that often are not protected well enough by the other means. In general, it is just good practice to think about what the potential outcomes are from a model and what those outcomes could lead to, to help minimize risk and regulatory troubles."
   }
 ]

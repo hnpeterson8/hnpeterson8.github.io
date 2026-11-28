@@ -5,22 +5,44 @@ date: last-modified
 format: html
 ---
 # Brief Summary
-*Weapons of Math Destruction* by Cathy O'Neil describes various different models that exist in the world today that are built on predujices and other harmful bases which cause harm to many. Often times these models do not have harm as an intended consequence but things like racial or socioeconomic biases can find their way into the model through things like proxy variables. Another one that often comes up are feedback loops. These are where the results of a poorly written model inform the model which creates feedback loops. Her main points throughout the book revolve around what she defines as the three elements of a WMD which are opacity, scale, and damage.
+*Weapons of Math Destruction* by Cathy O'Neil describes various different models that exist in the world today that are built on predujices and other harmful bases which cause harm to many. Often times these models do not have harm as an intended consequence, but things like racial or socioeconomic biases can find their way into the model through things like proxy variables. Another one that often comes up are feedback loops. These are where the results of a poorly written model continually inform the model creating a "feedback loop". Her main points throughout the book revolve around what she defines as the three elements of a WMD which are opacity, scale, and damage.
+
+# Main Takeaways
+Overall the book had a lot of good ideas and insights but there are three main takeaways I had:
+
+1. [Model Transparency](#model-transparency)
+
+2. [Data and Model Awareness](#data-and-model-awareness)
+
+3. [Model Implications](#model-implications)
+
+## 1. Model Transparency
+In the book, Cathy O'Neil explains how often times models are not transparent and thus are hard to follow what they are actually doing. For those impacted by models, it is frustrating when you cannot get an answer as to why you were rejected from a loan, denied insurance coverage, denied a job, etc. So model transparency helps alleviate these concerns. A good example of an industry that does have regulations that do allow for people to receive these insights is the credit industry. When someone applies for a credit card or other things revolving around credit, if they are denied they are entitled to know why. Similarly, you can obtain a credit report that explains why your FICO (or other variants of that score) is what it is. This lets people know what they can do to improve their scores. 
+
+Model transparency is also useful since it helps build trust and respect from customers, users, etc. Trust is crucial in business and can help a business succeed when people feel like they are not being lied to or deceived. Through striving to have transparent models, businesses are setting themselves up for success now and in the far future.
+
+## 2. Data and Model Awareness
+In addition to model transparency, we also want to have greater awareness for what our model is actually doing and what data we are using. There are many proxy variables that are used in various different models for things like race, gender, socioeconomic status, etc. These aren't all bad but often times these can lead to major problems especially when tied to race. So when we are aware of what data we are using and how it is being used, we can be more aware of what things our model is actually using to predict and strive to create more equitable models. 
+
+Data and model awareness allows us to create more fair models which again can lead to greater trust in the models and the businesses using them. Another major benefit of ensuring data and model awareness is that it can help a company stay out of legal trouble. There are many laws and regulations that help ensure fairness and equality. Violations of these laws can create major headaches and legal battles that could have been avoided by just being more aware of what your model was using. 
+
+## 3. Model Implications
+When we create models, the end goal should be in mind. But often there are unintended consequences that occur from the model. These could be things like a model predicting with high inaccuracy or producing feedback loops. Inaccurate predicting is a problem usually with the fitting of the model and is something to be checked before implementing models. Inaccurate prediction can often go hand in hand with feedback loops. An example she uses of this is the LSI-R model which is used to determine if a prisoner will recidivate. These have really harmful feedback loops that keeps "riskier" people in prison longer. But because maybe they are "riskier" they are monitored more closely and therefore more likely to get caught again, feeding the feedback loop to say it was correct. When maybe they would not have done anything again if they were in prison for less time or were able to get parole.
+
+Once again, by thinking through the implications of the models that one is building can help ensure trust and faith in your company remains. It can also help protect those that often are not protected well enough by the other means. In general, it is just good practice to think about what the potential outcomes are from a model and what those outcomes could lead to, to help minimize risk and regulatory troubles.
 
 
-MAKE SURE I ANSWER THESE QUESTIONS:
-- What were the most important ideas or insights you learned from the book?
-    - Model transparency is crucial to bring forth, when possible, to ensure that those affected by the model understand at least to some degree why they were impacted the way that they were. Good example is how we can get credit reports that detail why our score is what it is so we can improve it (good job FICO). 
-    - Being aware of what data is actually being used whether directly or indirectly through proxy variables (i.e. race and socioeconomic factors being detected from zip code). 
-    - Thinking about implications of model and how updating the model and keeping things up to date can help but also harm certain people. Being aware of feedback loops and how to prevent against these.
-- What do these ideas help us understand about data science and responsible professional practice?
-    - Model transparency: good practice as much as possible to ensure trust and openness with users/clients
-    - Being aware of how the model works and what variables are truly being captured is good to ensure laws/regulations are not broken, we are protecting minorities or discriminated groups, etc.
-    - Thinking through implications, scope, and harm is good to ensure that the values of the company are being upheld and we are not violating code of conducts or other regulations. It also keeps trust and respect of those involved which helps a business.
-- What specific practices, questions, or changes do you want to carry forward in your own work or life?
-    - Working towards creating model transparency, obviously within the bounds of what is necessary for protection for a company and other security factors. By also requesting personalized information about things like my credit score and encouraging others to do so as well can help show the need and want that people have to be able to be impacted by models and know why.
-    - Being aware of exactly what the model is doing, how much it can predict beyond what was intended, ensuring feedback loops remain ethical and try and avoid them from having too much influence.
-- What ideas did you question, disagree with, or find incomplete, and why?
-    - I think the author has really good points overall but the call to action I felt like was maybe to some degree a little extreme. The idea that the final decision should be a human I think is generally a good idea but sometimes isn't totally feasible but I do see her point and more human involvement should be present. I do think that she attacks corporations and other entities intentions more than she is realizing. She does make claims that do hint that some corporations don't have bad intentions but I do think, maybe niavely, that corporations and other entities do have good intentions behind the models, whether those models perform fairly or not. Overall her points I thought were pretty sound but she did have some claims that took things further than I would've thought necessary. 
+# Moving Forward
+As I move forward in my own career, I hope to push for model transparency, within the bounds of what is necessary for privacy and security. This might be ways of when I am creating a model, or a coworker/superior is, standing up and pushing for transparency. It could also be in trying to review a specific model to make sure that all involved understand what exactly the model is doing. Talking with superiors would help me and others know what kinds of information we can share with the public about the model so that they know how they are affected by it. One way that we can all do this is requesting information amount credit scores to understand better what things go into calculating them so that we can improve our scores. 
 
-    - FIND SOURCES/QUOTES/SPECIFIC CHAPTERS TO REFERENCE!!
+Another thing is to help make sure that we include more humans in the overall decision process. While different models are great and wonderful, they should never be the end all be all. There are, however, times and places for full automation. But, the outputs and decisions should be monitored still by humans to ensure them from going off track, by something like a feedback loop or other potential bug. As we have seen over the past few years but especially the past few weeks, AI is great but has some critical downfalls when it is fully entrusted with power. Things like Outlook, the FAA, major banks, etc. all going down within days. Whether this was a targeted attack or just a fail in multiple AI systems, it highlights the dangers of fully converting to AI for everything with limited human oversight. In my career, I hope that myself and others can help push to keep human oversight in the models and various other tasks.
+
+Important questions to ask are how much can the predict beyond what was intended? Can it guess gender, race, etc. based on the variables inputted into the model? Are those crucial for the model or is this violating regulations? Is the model staying within the bounds it was intended? Asking questions like these help ensure that protected information stays protected, models stay within their scope, and that feedback loops are not unintentionally created.
+
+
+# Critiques
+I think the author has really good points overall but the call to action I felt like was maybe to some degree a little extreme. The idea that the final decision should be a human I think is generally a good idea but sometimes isn't totally feasible but I do see her point and more human involvement should be present. I do think that she attacks corporations and other entities' intentions more than she is realizing. She does make claims that do hint that some corporations don't have bad intentions but I do think, maybe niavely, that corporations and other entities do have good intentions behind the models, whether those models perform fairly or not. Overall, her points I thought were pretty sound but she did have some claims that took things further than I would've thought necessary. 
+
+
+# Conclusion
+In conclusion, Cathy O'Neil's *Weapons of Math Destruction* provides many good insights into the dangers that math and modeling can and do have on people's lives because of lack of awareness for a models scale, opacity, and damage.
